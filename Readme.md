@@ -1,3 +1,7 @@
+> **No longer maintained.** BlueRival no longer works on this project. It stays here for reference: it gets no fixes, no security updates and no new releases. BlueRival's maintained open-source projects are at https://bluerival.com/oss.
+>
+> This repository is BlueRival's fork of [nestjs/nest](https://github.com/nestjs/nest). Look there for the project itself.
+
 <p align="center">
   <a href="https://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
 </p>
